@@ -3,6 +3,8 @@
 ## CSS
 
 * [Vertical Centering](http://vanseodesign.com/css/vertical-centering/)
+* [clearfix](http://stackoverflow.com/questions/8554043/what-is-clearfix)
+
 
 ## Markdown
 
